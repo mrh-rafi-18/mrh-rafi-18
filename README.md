@@ -17,11 +17,21 @@
 </p>
 
 ---
+### 💼 Work Experience
+
+**🧠 Machine Learning Intern**  
+*🏢 Robo Tech Valley, Dhaka, Bangladesh*  
+**📅 July 2025 – September 2025**  
+
+
+**🧠 Machine Learning Intern**  
+*🏢 Future Interns, Remote (India)*  
+**📅 October 2025 – Present**  
 
 ### 👨‍🎓 About Me
 
-- 🎓 CSE Student (Final Year) @ Green University of Bangladesh
-- 🔍 Actively Seeking: **AI/ML Internship or Full-time Role**  
+- 🎓 CSE Student  @ Green University of Bangladesh
+- 🔍 Actively Seeking: **AI/ML Engineer Full-time Role**  
 - 🔬 Researching:   
   **Real-time Computer Vision-Based Deep Neural Network Model for Continuous Bangla Sign Language Gesture Recognition Using Multiple Linguistic Features Analysis**  
 - 💬 Passionate about: Python, C++, Java, JavaScript, AI, NLP, Computer Vision
