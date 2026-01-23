@@ -19,14 +19,22 @@
 ---
 ### 💼 Work Experience
 
-**🧠 Machine Learning Intern**  
-*🏢 Robo Tech Valley, Dhaka, Bangladesh*  
-**📅 July 2025 – September 2025**  
+**🧠 AI Developer**  
+*🏢 Join Venture AI, Dhaka, Bangladesh*  
+**📅 January 2026 – Present**  
 
 
 **🧠 Machine Learning Intern**  
 *🏢 Future Interns, Remote (India)*  
 **📅 October 2025 – Present**  
+
+
+**🧠 Machine Learning Intern**  
+*🏢 Robo Tech Valley, Dhaka, Bangladesh*  
+**📅 July 2025 – September 2025**  
+
+
+
 
 ### 👨‍🎓 About Me
 
