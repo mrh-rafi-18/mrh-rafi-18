@@ -26,7 +26,7 @@
 
 **🧠 Machine Learning Intern**  
 *🏢 Future Interns, Remote (India)*  
-**📅 October 2025 – Present**  
+**📅 October 2025 – November 2025**  
 
 
 **🧠 Machine Learning Intern**  
