@@ -21,7 +21,7 @@
 
 **🧠 AI Developer**  
 *🏢 Join Venture AI, Dhaka, Bangladesh*  
-**📅 January 2026 – Present**  
+**📅 January 2026 – November 2026**  
 
 
 **🧠 Machine Learning Intern**  
